@@ -46,7 +46,9 @@ export function OfferPage({
   menu,
   notes,
   ctaLabel = "Zapytaj o wolny termin",
+  eventType,
 }: OfferPageProps) {
+  const ctaAnchor = eventType ? "#zapytanie" : "#kontakt";
   return (
     <div className="min-h-screen bg-background">
       <Navbar />
