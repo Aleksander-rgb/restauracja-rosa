@@ -74,37 +74,39 @@ export function Offers() {
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {offers.map((o, i) => (
-            <motion.a
-              key={o.title}
-              href="#kontakt"
+            <motion.div
+              key={o.title + o.to}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.5, delay: (i % 3) * 0.08 }}
-              className={`group relative overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-xl ${
-                o.featured ? "lg:col-span-2 lg:row-span-2" : ""
-              }`}
+              className={o.featured ? "lg:col-span-2 lg:row-span-2" : ""}
             >
-              <div className={`relative overflow-hidden ${o.featured ? "aspect-[16/11]" : "aspect-[4/3]"}`}>
-                <img
-                  src={o.img}
-                  alt={`${o.title} – Restauracja Rosa`}
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  loading="lazy"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-foreground/75 via-foreground/15 to-transparent" />
-                <div className="absolute inset-x-0 bottom-0 p-5 text-white md:p-6">
-                  <h3 className={`font-display ${o.featured ? "text-3xl md:text-4xl" : "text-2xl"}`}>
-                    {o.title}
-                  </h3>
-                  <p className="mt-2 max-w-md text-sm text-white/85 md:text-base">{o.desc}</p>
-                  <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[color:var(--rose-soft)]">
-                    Zapytaj o ofertę
-                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                  </span>
+              <Link
+                to={o.to}
+                className="group relative block h-full overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-xl"
+              >
+                <div className={`relative overflow-hidden ${o.featured ? "aspect-[16/11]" : "aspect-[4/3]"}`}>
+                  <img
+                    src={o.img}
+                    alt={`${o.title} – Restauracja Rosa`}
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-foreground/75 via-foreground/15 to-transparent" />
+                  <div className="absolute inset-x-0 bottom-0 p-5 text-white md:p-6">
+                    <h3 className={`font-display ${o.featured ? "text-3xl md:text-4xl" : "text-2xl"}`}>
+                      {o.title}
+                    </h3>
+                    <p className="mt-2 max-w-md text-sm text-white/85 md:text-base">{o.desc}</p>
+                    <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[color:var(--rose-soft)]">
+                      Zobacz ofertę
+                      <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                    </span>
+                  </div>
                 </div>
-              </div>
-            </motion.a>
+              </Link>
+            </motion.div>
           ))}
         </div>
       </div>
