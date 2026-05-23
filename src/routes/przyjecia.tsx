@@ -83,6 +83,7 @@ function PrzyjeciaPage() {
         "Białe pokrowce na krzesła: 5 zł/szt.",
       ]}
       ctaLabel="Zapytaj o termin"
+      eventType="Przyjęcie okolicznościowe"
     />
   );
 }

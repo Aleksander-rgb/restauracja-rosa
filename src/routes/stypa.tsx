@@ -89,6 +89,7 @@ function StypaPage() {
         "W razie potrzeby pomożemy z organizacją transportu gości.",
       ]}
       ctaLabel="Zadzwoń — pomożemy"
+      eventType="Stypa / Konsolacja"
     />
   );
 }

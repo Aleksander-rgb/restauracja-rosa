@@ -100,6 +100,7 @@ function CateringPage() {
         "Minimalna wartość zamówienia ustalana indywidualnie.",
       ]}
       ctaLabel="Wyceń catering"
+      eventType="Catering"
     />
   );
 }

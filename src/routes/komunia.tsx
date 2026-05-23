@@ -111,6 +111,7 @@ function KomuniaPage() {
         "Tort: 120 zł/kg; wniesienie własnego — 60 zł.",
       ]}
       ctaLabel="Rezerwuję komunię"
+      eventType="Komunia"
     />
   );
 }

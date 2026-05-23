@@ -94,6 +94,7 @@ function ChrzcinyPage() {
         "Tort: 120 zł/kg; wniesienie własnego — 60 zł.",
       ]}
       ctaLabel="Rezerwuję chrzciny"
+      eventType="Chrzciny"
     />
   );
 }
