@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Phone, ChevronDown, MapPin } from "lucide-react";
-import hero from "@/assets/rosa/wesele-rosa-sala-gorna.jpg";
+import hero from "@/assets/rosa/hero-banquet.jpg";
 import { Button } from "@/components/ui/button";
 
 export function Hero() {
