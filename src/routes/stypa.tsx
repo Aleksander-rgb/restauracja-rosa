@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { OfferPage } from "@/components/site/OfferPage";
+import { faqScript, serviceScript } from "@/lib/schema";
 import hero from "@/assets/rosa/DSC01388.jpg";
 
 export const Route = createFileRoute("/stypa")({
@@ -22,6 +23,15 @@ export const Route = createFileRoute("/stypa")({
       { property: "og:image", content: "/og.jpg" },
     ],
     links: [{ rel: "canonical", href: "/stypa" }],
+    scripts: [
+      faqScript([
+        { question: "Czy można zorganizować stypę w krótkim czasie?", answer: "Tak, jesteśmy w stanie przygotować konsolację zwykle w ciągu 1–2 dni od kontaktu." },
+        { question: "Ile kosztuje konsolacja w Restauracji Rosa?", answer: "Pakiet konsolacyjny w cenie 85 zł za osobę. Zupa, danie główne, przekąski, ciasto i napoje wliczone." },
+        { question: "Czy jest osobna sala na stypę?", answer: "Tak, dysponujemy oddzielną, spokojną salą z dyskretną obsługą kelnerską." },
+        { question: "Czy Restauracja Rosa pomaga w organizacji stypy?", answer: "Tak, pomagamy z liczbą gości, układem stołu, menu oraz w razie potrzeby z transportem gości." },
+      ]),
+      serviceScript("Stypa / Konsolacja", "85", "/stypa"),
+    ],
   }),
 });
 

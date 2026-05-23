@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { OfferPage } from "@/components/site/OfferPage";
+import { faqScript, serviceScript } from "@/lib/schema";
 import hero from "@/assets/rosa/Rosa-Nakrycie-Komunia.jpg";
 
 export const Route = createFileRoute("/komunia")({
@@ -23,6 +24,15 @@ export const Route = createFileRoute("/komunia")({
       { property: "og:image", content: "/og.jpg" },
     ],
     links: [{ rel: "canonical", href: "/komunia" }],
+    scripts: [
+      faqScript([
+        { question: "Ile kosztuje przyjęcie komunijne w Restauracji Rosa?", answer: "Kompletne menu komunijne w cenie 230 zł za osobę. W pakiecie zupa, dwa dania główne, przekąski, sałatki, desery i napoje bez limitu." },
+        { question: "Czy Restauracja Rosa oferuje dekoracje na komunię?", answer: "Tak, dekoracja stołów w stylu komunijnym jest wliczona w cenę pakietu." },
+        { question: "Czy jest menu dla dzieci na przyjęciu komunijnym?", answer: "Tak, oferujemy menu dla dzieci oraz opcje wegetariańskie i bezglutenowe." },
+        { question: "Gdzie zorganizować komunię na Białołęce?", answer: "Restauracja Rosa przy ul. Modlińskiej 121 — sala bankietowa z wieloletnim doświadczeniem w organizacji komunii." },
+      ]),
+      serviceScript("Komunia", "230", "/komunia"),
+    ],
   }),
 });
 

@@ -30,30 +30,6 @@ export const Route = createFileRoute("/")({
       { property: "og:url", content: "/" },
     ],
     links: [{ rel: "canonical", href: "/" }],
-    scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "Restaurant",
-          name: "Restauracja Rosa",
-          image: "/og.jpg",
-          telephone: "+48501384504",
-          servesCuisine: ["Polish", "European"],
-          priceRange: "$$",
-          address: {
-            "@type": "PostalAddress",
-            streetAddress: "ul. Modlińska 121",
-            addressLocality: "Warszawa",
-            postalCode: "03-186",
-            addressRegion: "Białołęka",
-            addressCountry: "PL",
-          },
-          areaServed: "Warszawa, Białołęka",
-          openingHours: ["Mo-Th 11:00-22:00", "Fr-Sa 11:00-23:00", "Su 12:00-21:00"],
-        }),
-      },
-    ],
   }),
 });
 
