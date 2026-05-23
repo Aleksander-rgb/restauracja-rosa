@@ -134,6 +134,7 @@ function WeselePage() {
         "Białe pokrowce na krzesła — 5 zł/szt.",
       ]}
       ctaLabel="Sprawdź wolny termin"
+      eventType="Wesele"
     />
   );
 }

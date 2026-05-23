@@ -5,6 +5,7 @@ import { Navbar } from "./Navbar";
 import { Contact } from "./Contact";
 import { Footer } from "./Footer";
 import { StickyMobileCTA } from "./StickyMobileCTA";
+import { InquiryForm } from "./InquiryForm";
 import { Button } from "@/components/ui/button";
 
 export type OfferPackage = {
@@ -31,6 +32,7 @@ export type OfferPageProps = {
   menu?: MenuGroup[];
   notes?: string[];
   ctaLabel?: string;
+  eventType?: string;
 };
 
 export function OfferPage({
@@ -44,7 +46,9 @@ export function OfferPage({
   menu,
   notes,
   ctaLabel = "Zapytaj o wolny termin",
+  eventType,
 }: OfferPageProps) {
+  const ctaAnchor = eventType ? "#zapytanie" : "#kontakt";
   return (
     <div className="min-h-screen bg-background">
       <Navbar />
@@ -84,7 +88,7 @@ export function OfferPage({
           </motion.p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Button asChild size="lg" className="h-12 px-7 bg-primary hover:bg-primary/90 shadow-lg">
-              <a href="#kontakt">{ctaLabel}</a>
+              <a href={ctaAnchor}>{ctaLabel}</a>
             </Button>
             <Button
               asChild
@@ -168,7 +172,7 @@ export function OfferPage({
                     ))}
                   </ul>
                   <Button asChild className="mt-6 bg-primary hover:bg-primary/90">
-                    <a href="#kontakt">
+                    <a href={ctaAnchor}>
                       Wybieram <ArrowRight className="ml-1.5 h-4 w-4" />
                     </a>
                   </Button>
@@ -261,6 +265,7 @@ export function OfferPage({
         </section>
       )}
 
+      {eventType && <InquiryForm eventType={eventType} />}
       <Contact />
       <Footer />
       <StickyMobileCTA />
