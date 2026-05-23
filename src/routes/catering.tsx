@@ -43,8 +43,7 @@ function CateringPage() {
       lead="Smaki Rosy w Twoim domu, biurze albo na evencie plenerowym. Półmiski, dania ciepłe, sałatki i desery — z dowozem na terenie Warszawy."
       heroImage={hero}
       intro={[
-        "Catering robimy z tych samych produktów i przepisów co przyjęcia w restauracji. Dostarczamy gotowe półmiski, dania w bemarach lub pełną obsługę z kelnerami — w zależności od formuły wydarzenia.",
-        "Obsługujemy urodziny w domu, spotkania firmowe, konferencje, kolacje świąteczne i lekkie eventy networkingowe.",
+        "— Catering prywatny i firmowy: półmiski, dania ciepłe, dowóz po Warszawie.",
       ]}
       highlights={[
         "Catering prywatny i firmowy",

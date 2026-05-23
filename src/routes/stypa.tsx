@@ -43,8 +43,7 @@ function StypaPage() {
       lead="Wiemy, że to trudny czas. Zajmiemy się organizacją w ciszy i skupieniu, żebyście mogli być razem z rodziną."
       heroImage={hero}
       intro={[
-        "Konsolacje organizujemy z pełnym wyczuciem — bez nachalności, w spokojnej oprawie. Dysponujemy oddzielną salą, dyskretną obsługą i prostym, tradycyjnym menu.",
-        "Możemy przygotować przyjęcie w krótkim terminie (zwykle 1–2 dni), pomagamy z liczbą gości i ułożeniem stołu.",
+        "— Spokojna konsolacja w dyskretnej sali, tradycyjne menu i organizacja w 1–2 dni.",
       ]}
       highlights={[
         "Możliwość organizacji w 1–2 dni",
