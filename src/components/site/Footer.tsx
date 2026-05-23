@@ -7,7 +7,7 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 md:px-6">
         <div className="grid gap-8 md:grid-cols-4">
           <div className="md:col-span-2">
-            <img src={logo} alt="Restauracja Rosa" className="h-14 w-auto" />
+            <img src={logo} alt="Restauracja Rosa" className="h-14 w-auto mix-blend-multiply" />
             <p className="mt-4 max-w-sm text-sm text-muted-foreground">
               Rodzinna restauracja i sala bankietowa na warszawskiej Białołęce.
               Organizujemy wesela, komunie, chrzciny, jubileusze i eventy firmowe.
