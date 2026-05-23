@@ -93,7 +93,7 @@ export function InquiryForm({ eventType }: InquiryFormProps) {
                 <span className="rounded-full bg-primary px-3 py-1 text-xs font-semibold text-primary-foreground">
                   {eventType}
                 </span>
-              </<parameter name="file_path">src/components/site/InquiryForm.tsx</parameter>
+              </div>
 
               <div className="grid gap-5 sm:grid-cols-2">
                 <div className="space-y-2">
