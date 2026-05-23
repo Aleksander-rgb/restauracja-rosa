@@ -4,12 +4,12 @@ import logo from "@/assets/rosa/logo.png";
 import { Button } from "@/components/ui/button";
 
 const links = [
-  { href: "#oferta", label: "Oferta" },
-  { href: "#o-nas", label: "O nas" },
-  { href: "#galeria", label: "Galeria" },
-  { href: "#menu", label: "Menu" },
-  { href: "#opinie", label: "Opinie" },
-  { href: "#kontakt", label: "Kontakt" },
+  { href: "/#oferta", label: "Oferta" },
+  { href: "/#o-nas", label: "O nas" },
+  { href: "/#galeria", label: "Galeria" },
+  { href: "/#menu", label: "Menu" },
+  { href: "/#opinie", label: "Opinie" },
+  { href: "/#kontakt", label: "Kontakt" },
 ];
 
 export function Navbar() {
@@ -56,7 +56,7 @@ export function Navbar() {
             <Phone className="h-4 w-4" /> 501 384 504
           </a>
           <Button asChild size="sm" className="bg-primary hover:bg-primary/90">
-            <a href="#kontakt">Zapytaj o termin</a>
+            <a href="/#kontakt">Zapytaj o termin</a>
           </Button>
         </div>
 
