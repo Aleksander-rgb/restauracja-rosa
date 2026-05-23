@@ -4,12 +4,12 @@ import logo from "@/assets/rosa/logo.png";
 import { Button } from "@/components/ui/button";
 
 const links = [
-  { href: "#oferta", label: "Oferta" },
-  { href: "#o-nas", label: "O nas" },
-  { href: "#galeria", label: "Galeria" },
-  { href: "#menu", label: "Menu" },
-  { href: "#opinie", label: "Opinie" },
-  { href: "#kontakt", label: "Kontakt" },
+  { href: "/#oferta", label: "Oferta" },
+  { href: "/#o-nas", label: "O nas" },
+  { href: "/#galeria", label: "Galeria" },
+  { href: "/#menu", label: "Menu" },
+  { href: "/#opinie", label: "Opinie" },
+  { href: "/#kontakt", label: "Kontakt" },
 ];
 
 export function Navbar() {
