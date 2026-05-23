@@ -265,6 +265,7 @@ export function OfferPage({
         </section>
       )}
 
+      {eventType && <InquiryForm eventType={eventType} />}
       <Contact />
       <Footer />
       <StickyMobileCTA />
