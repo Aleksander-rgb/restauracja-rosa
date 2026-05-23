@@ -14,37 +14,44 @@ const offers = [
     title: "Wesela",
     desc: "Wyjątkowy dzień w eleganckiej oprawie. Dwie sale, dekoracje, indywidualne menu i pełna obsługa.",
     img: wesela,
+    to: "/wesele" as const,
     featured: true,
   },
   {
     title: "Komunie",
     desc: "Uroczyste przyjęcie komunijne dla najbliższych — kwiaty, słodki stół i pyszne menu dla dzieci.",
     img: komunia,
+    to: "/komunia" as const,
   },
   {
     title: "Chrzciny",
     desc: "Ciepła, rodzinna atmosfera na pierwszą uroczystość Maluszka.",
     img: chrzciny,
+    to: "/chrzciny" as const,
   },
   {
     title: "Jubileusze",
     desc: "Okrągłe rocznice, urodziny i jubileusze — celebrujemy razem z Państwem.",
     img: jubileusze,
+    to: "/przyjecia" as const,
   },
   {
     title: "Eventy firmowe",
     desc: "Spotkania integracyjne, konferencje, kolacje świąteczne i spotkania biznesowe.",
     img: firmowe,
+    to: "/przyjecia" as const,
   },
   {
     title: "Catering",
     desc: "Smaki Rosy w Państwa domu lub biurze — pełna obsługa wydarzeń zewnętrznych.",
     img: catering,
+    to: "/catering" as const,
   },
   {
     title: "Stypy / Konsolacje",
     desc: "Dyskretna, pełna szacunku oprawa rodzinnych uroczystości pożegnalnych.",
     img: stypy,
+    to: "/stypa" as const,
   },
 ];
 
