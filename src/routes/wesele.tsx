@@ -44,8 +44,7 @@ function WeselePage() {
       lead="Wasz dzień, nasze doświadczenie. Tworzymy wesela z duszą — bez sztywnej etykiety, za to z pysznym jedzeniem i ciepłą atmosferą."
       heroImage={hero}
       intro={[
-        "Od lat organizujemy wesela dla par, które szukają sprawdzonego miejsca blisko Warszawy — z parkingiem, dwiema salami i kuchnią, do której goście wracają jeszcze długo po przyjęciu.",
-        "Pomagamy ułożyć agendę dnia, dobrać menu i dekoracje, podpowiadamy zaufanych dostawców (fotograf, DJ, florystka). Wasze zadanie: cieszyć się chwilą.",
+        "— Dwie sale do 120 osób, parking, menu skrojone pod Was i spokojna organizacja bez stresu.",
       ]}
       highlights={[
         "Dwie sale (dolna i górna) — do ok. 120 osób",

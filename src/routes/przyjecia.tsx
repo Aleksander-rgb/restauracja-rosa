@@ -43,8 +43,7 @@ function PrzyjeciaPage() {
       lead="Urodziny, jubileusze, 18-stki, imieniny, spotkania firmowe. Każdą uroczystość organizujemy pod klucz — od dekoracji po wymarzone menu."
       heroImage={hero}
       intro={[
-        "W Restauracji Rosa goszczą okrągłe rocznice, 18-stki, urodziny, jubileusze ślubów, spotkania świąteczne i integracje firmowe. Mamy dwie sale: dolną — kameralną i górną — większą, dobrze sprawdzającą się przy imprezach do ok. 120 osób.",
-        "Dobierzemy menu i czas trwania przyjęcia do okazji, podpowiemy układ sali i pomożemy z dekoracjami.",
+        "— Urodziny, jubileusze, firmówki: dwie sale, menu pod klucz i pełna obsługa.",
       ]}
       highlights={[
         "Dwie sale do wyboru — kameralna i większa",

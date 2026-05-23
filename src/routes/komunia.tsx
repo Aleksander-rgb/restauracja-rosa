@@ -44,8 +44,7 @@ function KomuniaPage() {
       lead="Uroczyste, ale ciepłe i rodzinne. Zajmiemy się wszystkim — od dekoracji stołu po menu dla najmłodszych — żebyście mogli skupić się na dziecku."
       heroImage={hero}
       intro={[
-        "Przyjęcia komunijne organizujemy od wielu lat. Wiemy, jak ważne są drobiazgi: aniołki na stole, świeże kwiaty, kącik dla dzieci i menu, które smakuje również najmłodszym gościom.",
-        "Możemy zarezerwować jedną z dwóch sal, przygotować osobne stoliki dla dzieci i zadbać o tort komunijny — wystarczy jeden telefon.",
+        "— Komunia w kameralnej sali: dekoracje, menu dla dzieci, słodki stół i pełna obsługa.",
       ]}
       highlights={[
         "Dekoracja stołów w stylu komunijnym w cenie",

@@ -43,8 +43,7 @@ function ChrzcinyPage() {
       lead="Pierwsza uroczystość Maluszka zasługuje na spokojne, kameralne miejsce. Zadbamy o stół, ciasta i napoje — Wy o najważniejszych gości."
       heroImage={hero}
       intro={[
-        "Przyjęcia chrzcinowe organizujemy zarówno dla najbliższej rodziny (kilkanaście osób), jak i większych spotkań do 80 gości. Możemy wydzielić salę, ustawić stół rodzinny lub osobne stoliki.",
-        "Pomagamy dobrać dekoracje w pastelowych kolorach, zarezerwować tort i przygotować menu, które posmakuje też dzieciom.",
+        "— Chrzciny od kilkunastu do 80 osób: pastelowe dekoracje, tort i menu dopasowane do rodziny.",
       ]}
       highlights={[
         "Trzy warianty menu — od kameralnego po obfite",
