@@ -23,7 +23,38 @@ const reviews = [
     occasion: "Spotkanie firmowe",
     text: "Organizowaliśmy w Rosie wigilię firmową dla 60 osób. Wszystko sprawne, profesjonalne, smaczne. Wracamy co roku.",
   },
+  {
+    name: "Katarzyna W.",
+    occasion: "Wesele · 80 gości",
+    text: "Profesjonalna obsługa, pyszne jedzenie i piękny wystrój sali. Pani Iwona zadbała o każdy detal — czuliśmy się jak w domu. Goście do dziś pytają, gdzie tak smacznie karmili!",
+  },
+  {
+    name: "Tomasz i Ewa",
+    occasion: "Chrzciny syna",
+    text: "Kameralna, ciepła atmosfera i przepyszne dania. Wszystko dograne perfekcyjnie, a cena bardzo uczciwa. Z czystym sumieniem polecamy Rosę każdemu.",
+  },
+  {
+    name: "Joanna M.",
+    occasion: "50. urodziny",
+    text: "Świętowałam u Rosy okrągłe urodziny i było cudownie. Sala elegancka, obsługa uważna, a kuchnia — palce lizać. Wracam na kolejne okazje!",
+  },
+  {
+    name: "Robert K.",
+    occasion: "Stypa",
+    text: "W trudnym czasie znaleźliśmy w Rosie zrozumienie i pełne wsparcie. Wszystko zostało zorganizowane dyskretnie i z wielkim taktem. Bardzo dziękujemy.",
+  },
+  {
+    name: "Aleksandra P.",
+    occasion: "Komunia syna",
+    text: "Pyszne jedzenie, miła obsługa i piękna sala w rozsądnej cenie. Dzieci były zachwycone słodkim stołem, a dorośli kuchnią. Polecamy z całego serca!",
+  },
+  {
+    name: "Michał D.",
+    occasion: "18. urodziny córki",
+    text: "Wszystko na najwyższym poziomie — od pierwszego kontaktu, przez menu, aż po obsługę w trakcie imprezy. Córka i jej znajomi byli zachwyceni.",
+  },
 ];
+
 
 export function Testimonials() {
   const [i, setI] = useState(0);
