@@ -172,7 +172,7 @@ export function OfferPage({
                     ))}
                   </ul>
                   <Button asChild className="mt-6 bg-primary hover:bg-primary/90">
-                    <a href="#kontakt">
+                    <a href={ctaAnchor}>
                       Wybieram <ArrowRight className="ml-1.5 h-4 w-4" />
                     </a>
                   </Button>
