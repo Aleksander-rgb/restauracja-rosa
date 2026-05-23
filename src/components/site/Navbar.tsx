@@ -5,9 +5,9 @@ import { Button } from "@/components/ui/button";
 
 const links = [
   { href: "/#oferta", label: "Oferta" },
+  { href: "/karta-dan", label: "Karta dań" },
   { href: "/#o-nas", label: "O nas" },
   { href: "/#galeria", label: "Galeria" },
-  { href: "/#menu", label: "Menu" },
   { href: "/#opinie", label: "Opinie" },
   { href: "/#kontakt", label: "Kontakt" },
 ];
