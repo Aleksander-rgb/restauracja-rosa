@@ -5,6 +5,7 @@ import { Navbar } from "./Navbar";
 import { Contact } from "./Contact";
 import { Footer } from "./Footer";
 import { StickyMobileCTA } from "./StickyMobileCTA";
+import { InquiryForm } from "./InquiryForm";
 import { Button } from "@/components/ui/button";
 
 export type OfferPackage = {
@@ -31,6 +32,7 @@ export type OfferPageProps = {
   menu?: MenuGroup[];
   notes?: string[];
   ctaLabel?: string;
+  eventType?: string;
 };
 
 export function OfferPage({
