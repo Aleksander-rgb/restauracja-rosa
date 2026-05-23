@@ -56,7 +56,7 @@ export function Navbar() {
             <Phone className="h-4 w-4" /> 501 384 504
           </a>
           <Button asChild size="sm" className="bg-primary hover:bg-primary/90">
-            <a href="#kontakt">Zapytaj o termin</a>
+            <a href="/#kontakt">Zapytaj o termin</a>
           </Button>
         </div>
 
