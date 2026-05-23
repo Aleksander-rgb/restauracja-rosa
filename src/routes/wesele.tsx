@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { OfferPage } from "@/components/site/OfferPage";
+import { faqScript, serviceScript } from "@/lib/schema";
 import hero from "@/assets/rosa/wesele-rosa-sala-gorna-stoly.jpg";
 
 export const Route = createFileRoute("/wesele")({
@@ -23,6 +24,15 @@ export const Route = createFileRoute("/wesele")({
       { property: "og:image", content: "/og.jpg" },
     ],
     links: [{ rel: "canonical", href: "/wesele" }],
+    scripts: [
+      faqScript([
+        { question: "Ile osób pomieści sala weselna Restauracji Rosa?", answer: "Do około 120 osób w dwóch salach (dolna i górna)." },
+        { question: "Ile kosztuje wesele w Restauracji Rosa na Białołęce?", answer: "Pakiety od 110 zł do 276 zł za osobę. Cena zależy od wariantu menu i czasu trwania przyjęcia." },
+        { question: "Czy Restauracja Rosa ma parking dla gości weselnych?", answer: "Tak, dysponujemy własnym parkingiem i dogodnym dojazdem z centrum Warszawy." },
+        { question: "Czy można zorganizować wesele z własnym alkoholem?", answer: "Tak, oferujemy opcję korkowego: 15 zł/os. lub 25 zł za butelkę własnego alkoholu." },
+      ]),
+      serviceScript("Wesele", "110–276", "/wesele"),
+    ],
   }),
 });
 

@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { OfferPage } from "@/components/site/OfferPage";
+import { faqScript, serviceScript } from "@/lib/schema";
 import hero from "@/assets/rosa/Aniol-Komunia.jpg";
 
 export const Route = createFileRoute("/chrzciny")({
@@ -22,6 +23,15 @@ export const Route = createFileRoute("/chrzciny")({
       { property: "og:image", content: "/og.jpg" },
     ],
     links: [{ rel: "canonical", href: "/chrzciny" }],
+    scripts: [
+      faqScript([
+        { question: "Ile kosztują chrzciny w Restauracji Rosa?", answer: "Od 110 zł do 208 zł za osobę w zależności od wybranego pakietu menu." },
+        { question: "Czy można zorganizować chrzciny dla małej grupy?", answer: "Tak, oferujemy kameralne przyjęcia nawet dla kilkunastu osób, jak i większe spotkania do 80 gości." },
+        { question: "Czy jest parking przy Restauracji Rosa na chrzciny?", answer: "Tak, dysponujemy własnym parkingiem i wygodnym dojazdem z Warszawy." },
+        { question: "Czy Restauracja Rosa oferuje tort na chrzciny?", answer: "Tak, przygotowujemy tort na zamówienie (120 zł/kg) lub można wnieść własny za dopłatą 60 zł." },
+      ]),
+      serviceScript("Chrzciny", "110–208", "/chrzciny"),
+    ],
   }),
 });
 

@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { OfferPage } from "@/components/site/OfferPage";
+import { faqScript, serviceScript } from "@/lib/schema";
 import hero from "@/assets/rosa/IMG_2261.jpg";
 
 export const Route = createFileRoute("/przyjecia")({
@@ -22,6 +23,15 @@ export const Route = createFileRoute("/przyjecia")({
       { property: "og:image", content: "/og.jpg" },
     ],
     links: [{ rel: "canonical", href: "/przyjecia" }],
+    scripts: [
+      faqScript([
+        { question: "Jakie przyjęcia okolicznościowe organizuje Restauracja Rosa?", answer: "Urodziny, jubileusze, 18-stki, imieniny, spotkania rodzinne oraz eventy i integracje firmowe." },
+        { question: "Ile kosztuje przyjęcie okolicznościowe w Restauracji Rosa?", answer: "Pięć wariantów menu od 110 zł do 276 zł za osobę. Dopasowujemy pakiet do rodzaju imprezy i liczby gości." },
+        { question: "Czy sala na Białołęce ma parking?", answer: "Tak, własny parking i dogodny dojazd z centrum Warszawy." },
+        { question: "Ile osób pomieści sala na przyjęcie okolicznościowe?", answer: "Dwie sale do wyboru — dolna kameralna i górna większa, razem do około 120 osób." },
+      ]),
+      serviceScript("Przyjęcia okolicznościowe", "110–276", "/przyjecia"),
+    ],
   }),
 });
 

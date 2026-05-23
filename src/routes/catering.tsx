@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { OfferPage } from "@/components/site/OfferPage";
+import { faqScript, serviceScript } from "@/lib/schema";
 import hero from "@/assets/rosa/IMG_2010.jpg";
 
 export const Route = createFileRoute("/catering")({
@@ -22,6 +23,15 @@ export const Route = createFileRoute("/catering")({
       { property: "og:image", content: "/og.jpg" },
     ],
     links: [{ rel: "canonical", href: "/catering" }],
+    scripts: [
+      faqScript([
+        { question: "Czy Restauracja Rosa oferuje catering w Warszawie?", answer: "Tak, świadczymy catering prywatny i firmowy z dowozem na terenie Warszawy." },
+        { question: "Jakie dania są w ofercie cateringowej?", answer: "Półmiski zimne, dania ciepłe, sałatki, ciasta domowe, lunch boxy oraz finger food na eventy." },
+        { question: "Czy catering obejmuje obsługę kelnerską?", answer: "Tak, na życzenie zapewniamy pełną obsługę kelnerską oraz wynajem zastawy i sprzętu." },
+        { question: "Jaki jest minimalny koszt zamówienia cateringowego?", answer: "Minimalna wartość zamówienia jest ustalana indywidualnie w zależności od zakresu i lokalizacji dowozu." },
+      ]),
+      serviceScript("Catering", "0", "/catering"),
+    ],
   }),
 });
 

@@ -7,6 +7,7 @@ import {
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
+import { localBusinessScript } from "@/lib/schema";
 
 import appCss from "../styles.css?url";
 
@@ -72,15 +73,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "Restauracja Rosa — Warszawa Białołęka" },
+      { name: "description", content: "Rodzinna restauracja i sala bankietowa na Białołęce. Organizujemy wesela, komunie, chrzciny, jubileusze, stypy i catering." },
+      { name: "author", content: "Restauracja Rosa" },
+      { property: "og:title", content: "Restauracja Rosa — Warszawa Białołęka" },
+      { property: "og:description", content: "Rodzinna restauracja i sala bankietowa na Białołęce. Wesela, komunie, chrzciny i catering." },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:site", content: "@restauracjarosa" },
     ],
+    scripts: [localBusinessScript()],
     links: [
       {
         rel: "stylesheet",
