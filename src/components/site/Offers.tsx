@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 import wesela from "@/assets/rosa/wesele-rosa-stol-mlodych.jpg";
 import komunia from "@/assets/rosa/Rosa-Nakrycie-Komunia.jpg";
 import chrzciny from "@/assets/rosa/Aniol-Komunia.jpg";
