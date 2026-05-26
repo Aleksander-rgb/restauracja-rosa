@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Heart, Users, Utensils, Calendar } from "lucide-react";
 import img1 from "@/assets/rosa/about-hall.jpg";
-import img2 from "@/assets/rosa/about-dish.jpg";
+import img2 from "@/assets/rosa/camembert-zurawina.jpg";
 
 const stats = [
   { icon: Calendar, value: "20+", label: "lat doświadczenia" },

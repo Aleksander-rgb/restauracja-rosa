@@ -6,7 +6,7 @@ import komunia from "@/assets/rosa/Rosa-Nakrycie-Komunia.jpg";
 import chrzciny from "@/assets/rosa/Aniol-Komunia.jpg";
 import jubileusze from "@/assets/rosa/IMG_2261.jpg";
 import firmowe from "@/assets/rosa/IMG_2194.jpg";
-import catering from "@/assets/rosa/IMG_2010.jpg";
+import catering from "@/assets/rosa/krewetki-czosnek.jpg";
 import stypy from "@/assets/rosa/stypa-konsolacja.jpg";
 
 const offers = [
