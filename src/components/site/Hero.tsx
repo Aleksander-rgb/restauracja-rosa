@@ -64,14 +64,14 @@ export function Hero() {
 
         <motion.a
           href="tel:+48501384504"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
+          initial={{ opacity: 0, scale: 0.95 }}
+          animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.7, delay: 0.5 }}
-          className="mt-8 inline-flex items-center gap-2 text-sm text-white/90 hover:text-white"
+          className="mt-10 inline-flex items-center gap-3 rounded-full bg-white/95 px-7 py-4 text-foreground shadow-2xl ring-2 ring-[color:var(--rose-soft)]/60 transition-transform hover:scale-105"
         >
-          <Phone className="h-4 w-4" />
-          <span>Szybki kontakt:</span>
-          <span className="font-semibold">501 384 504</span>
+          <Phone className="h-6 w-6 text-primary" />
+          <span className="text-sm font-medium uppercase tracking-wider text-muted-foreground">Zadzwoń:</span>
+          <span className="font-display text-2xl font-bold text-primary md:text-3xl">501 384 504</span>
         </motion.a>
       </div>
 

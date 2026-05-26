@@ -37,7 +37,7 @@ export function Footer() {
             <ul className="mt-3 space-y-2 text-sm">
               <li><a href="#oferta" className="text-muted-foreground hover:text-primary">Oferta</a></li>
               <li><a href="#galeria" className="text-muted-foreground hover:text-primary">Galeria</a></li>
-              <li><a href="#menu" className="text-muted-foreground hover:text-primary">Karta dań</a></li>
+              
               <li><a href="#kontakt" className="text-muted-foreground hover:text-primary">Kontakt</a></li>
             </ul>
           </div>

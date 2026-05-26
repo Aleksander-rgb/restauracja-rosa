@@ -45,7 +45,7 @@ export function OfferPage({
   packages,
   menu,
   notes,
-  ctaLabel = "Zapytaj o wolny termin",
+  ctaLabel = "Zapytaj o termin",
   eventType,
 }: OfferPageProps) {
   const ctaAnchor = eventType ? "#zapytanie" : "#kontakt";
