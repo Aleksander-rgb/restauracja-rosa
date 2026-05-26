@@ -14,7 +14,7 @@ export function Footer() {
             </p>
             <div className="mt-5 flex gap-3">
               <a
-                href="https://www.facebook.com/restauracjarosa"
+                href="https://www.facebook.com/restauracjarosa/?locale=pl_PL"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="rounded-full border border-border bg-card p-2 text-foreground/70 hover:text-primary hover:border-primary"
@@ -23,7 +23,9 @@ export function Footer() {
                 <Facebook className="h-4 w-4" />
               </a>
               <a
-                href="#"
+                href="https://www.instagram.com/restauracja_rosa/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="rounded-full border border-border bg-card p-2 text-foreground/70 hover:text-primary hover:border-primary"
                 aria-label="Instagram"
               >
