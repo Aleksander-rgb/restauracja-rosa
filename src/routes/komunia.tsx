@@ -119,7 +119,7 @@ function KomuniaPage() {
         "Korkowe za własny alkohol: 15 zł/os. lub 25 zł/butelkę.",
         "Tort: 120 zł/kg; wniesienie własnego — 60 zł.",
       ]}
-      ctaLabel="Rezerwuję komunię"
+      ctaLabel="Zapytaj o termin"
       eventType="Komunia"
     />
   );

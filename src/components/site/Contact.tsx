@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { z } from "zod";
-import { Phone, Mail, MapPin, Clock, CheckCircle2 } from "lucide-react";
+import { Phone, Mail, MapPin, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -89,11 +89,13 @@ export function Contact() {
           >
             <a
               href="tel:+48501384504"
-              className="block rounded-2xl border border-border bg-card p-6 transition-all hover:border-primary hover:shadow-md"
+              className="block rounded-2xl border-2 border-primary bg-primary p-6 text-primary-foreground shadow-lg transition-all hover:shadow-xl"
             >
-              <Phone className="h-6 w-6 text-primary" />
-              <p className="mt-3 text-sm text-muted-foreground">Zadzwoń do nas</p>
-              <p className="mt-1 font-display text-2xl text-foreground">501 384 504</p>
+              <div className="flex items-center gap-2 text-sm font-semibold uppercase tracking-wider opacity-90">
+                <Phone className="h-5 w-5" /> Zadzwoń od razu
+              </div>
+              <p className="mt-2 font-display text-4xl font-bold md:text-5xl">501 384 504</p>
+              <p className="mt-2 text-sm opacity-90">Najszybsza odpowiedź — odbieramy 7 dni w tygodniu</p>
             </a>
 
             <a
@@ -112,16 +114,6 @@ export function Contact() {
               <p className="mt-3 text-sm text-muted-foreground">Adres</p>
               <p className="mt-1 font-semibold text-foreground">ul. Modlińska 121</p>
               <p className="text-foreground">03-186 Warszawa, Białołęka</p>
-            </div>
-
-            <div className="rounded-2xl border border-border bg-card p-6">
-              <Clock className="h-6 w-6 text-primary" />
-              <p className="mt-3 text-sm text-muted-foreground">Godziny otwarcia</p>
-              <div className="mt-2 space-y-1 text-sm text-foreground">
-                <div className="flex justify-between"><span>Pon – Czw</span><span>11:00 – 22:00</span></div>
-                <div className="flex justify-between"><span>Pt – Sob</span><span>11:00 – 23:00</span></div>
-                <div className="flex justify-between"><span>Niedziela</span><span>12:00 – 21:00</span></div>
-              </div>
             </div>
 
             <div className="overflow-hidden rounded-2xl border border-border">

@@ -5,7 +5,6 @@ import { Button } from "@/components/ui/button";
 
 const links = [
   { href: "/#oferta", label: "Oferta" },
-  { href: "/karta-dan", label: "Karta dań" },
   { href: "/#o-nas", label: "O nas" },
   { href: "/#galeria", label: "Galeria" },
   { href: "/#opinie", label: "Opinie" },
@@ -49,9 +48,9 @@ export function Navbar() {
         <div className="hidden items-center gap-3 lg:flex">
           <a
             href="tel:+48501384504"
-            className="flex items-center gap-2 text-sm font-semibold text-primary"
+            className="flex items-center gap-2 rounded-full bg-primary/10 px-4 py-2 text-lg font-bold text-primary ring-1 ring-primary/30 transition-colors hover:bg-primary hover:text-primary-foreground"
           >
-            <Phone className="h-4 w-4" /> 501 384 504
+            <Phone className="h-5 w-5" /> 501 384 504
           </a>
           <Button asChild size="sm" className="bg-primary hover:bg-primary/90">
             <a href="/#kontakt">Zapytaj o termin</a>
