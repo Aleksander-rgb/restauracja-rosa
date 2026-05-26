@@ -48,9 +48,12 @@ export function Navbar() {
         <div className="hidden items-center gap-3 lg:flex">
           <a
             href="tel:+48501384504"
-            className="flex items-center gap-2 rounded-full bg-primary/10 px-4 py-2 text-lg font-bold text-primary ring-1 ring-primary/30 transition-colors hover:bg-primary hover:text-primary-foreground"
+            className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-2 text-lg font-bold text-primary ring-1 ring-primary/30 transition-colors hover:bg-primary hover:text-primary-foreground"
           >
-            <Phone className="h-5 w-5" /> 501 384 504
+            <span className="flex flex-nowrap items-baseline gap-1.5 whitespace-nowrap">
+              <Phone className="h-5 w-5 flex-shrink-0 self-center" />
+              <span className="leading-none">501 384 504</span>
+            </span>
           </a>
           <Button asChild size="sm" className="bg-primary hover:bg-primary/90">
             <a href="/#kontakt">Zapytaj o termin</a>
