@@ -47,16 +47,16 @@ export function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.3 }}
-          className="mt-9 flex flex-col items-center gap-3 sm:flex-row"
+          className="mt-9 flex w-full max-w-sm flex-col items-stretch gap-3 sm:w-auto sm:max-w-none sm:flex-row sm:items-center"
         >
-          <Button asChild size="lg" className="h-12 px-7 text-base bg-primary hover:bg-primary/90 shadow-lg">
+          <Button asChild size="lg" className="h-12 px-7 text-base leading-none bg-primary hover:bg-primary/90 shadow-lg">
             <a href="#kontakt">Zorganizuj przyjęcie</a>
           </Button>
           <Button
             asChild
             size="lg"
             variant="outline"
-            className="h-12 px-7 text-base border-white/50 bg-transparent text-white hover:bg-white hover:text-foreground"
+            className="h-12 px-7 text-base leading-none border-white/50 bg-transparent text-white hover:bg-white hover:text-foreground"
           >
             <a href="#oferta">Zobacz ofertę</a>
           </Button>
@@ -67,12 +67,12 @@ export function Hero() {
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.7, delay: 0.5 }}
-          className="mt-10 inline-flex flex-nowrap items-center justify-center gap-3 self-center rounded-full bg-white/95 px-7 py-4 text-foreground shadow-2xl ring-2 ring-[color:var(--rose-soft)]/60 transition-transform hover:scale-105"
+          className="mt-6 inline-flex h-14 flex-nowrap items-center justify-center gap-3 self-center rounded-full bg-white/95 px-7 text-foreground shadow-2xl ring-2 ring-[color:var(--rose-soft)]/60 transition-transform hover:scale-105"
         >
-          <Phone className="h-6 w-6 flex-shrink-0 text-primary" />
-          <span className="flex items-baseline gap-2 whitespace-nowrap">
+          <Phone className="h-5 w-5 flex-shrink-0 text-primary" />
+          <span className="flex items-center gap-2 whitespace-nowrap leading-none">
             <span className="text-sm font-medium uppercase tracking-wider text-muted-foreground">Zadzwoń:</span>
-            <span className="font-display text-2xl font-bold leading-none text-primary md:text-3xl">501 384 504</span>
+            <span className="font-display text-2xl font-bold text-primary">501 384 504</span>
           </span>
         </motion.a>
       </div>
