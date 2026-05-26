@@ -23,8 +23,15 @@ import g18 from "@/assets/rosa/DSC01464.jpg";
 import g19 from "@/assets/rosa/slodki-stol.jpg";
 import g20 from "@/assets/rosa/krewetki-czosnek.jpg";
 import g21 from "@/assets/rosa/camembert-zurawina.jpg";
+import n1 from "@/assets/rosa/new-stol-rustykalny.jpg";
+import n2 from "@/assets/rosa/new-sala-wesele.jpg";
+import n3 from "@/assets/rosa/new-sala-lampki.jpg";
+import n4 from "@/assets/rosa/new-urodziny-50.jpg";
+import n5 from "@/assets/rosa/new-slodki-stol-2.jpg";
+import n6 from "@/assets/rosa/new-ciasta-owoce.jpg";
+import n7 from "@/assets/rosa/new-stol-fiolet.jpg";
 
-const images = [g1, g19, g2, g6, g20, g3, g11, g7, g4, g21, g12, g8, g5, g13, g9, g14, g15, g10, g16, g17, g18];
+const images = [n2, g19, n1, g6, g20, n3, n5, g7, g4, g21, n7, g8, n4, g13, g9, g14, n6, g10, g16, g17, g18];
 
 export function Gallery() {
   const [active, setActive] = useState<number | null>(null);

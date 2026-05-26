@@ -1,11 +1,11 @@
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { Link } from "@tanstack/react-router";
-import wesela from "@/assets/rosa/wesele-rosa-stol-mlodych.jpg";
+import wesela from "@/assets/rosa/new-sala-wesele.jpg";
 import komunia from "@/assets/rosa/Rosa-Nakrycie-Komunia.jpg";
-import chrzciny from "@/assets/rosa/Aniol-Komunia.jpg";
-import jubileusze from "@/assets/rosa/IMG_2261.jpg";
-import firmowe from "@/assets/rosa/IMG_2194.jpg";
+import chrzciny from "@/assets/rosa/slodki-stol.jpg";
+import jubileusze from "@/assets/rosa/new-urodziny-50.jpg";
+import firmowe from "@/assets/rosa/new-stol-fiolet.jpg";
 import catering from "@/assets/rosa/krewetki-czosnek.jpg";
 import stypy from "@/assets/rosa/stypa-konsolacja.jpg";
 
