@@ -57,7 +57,7 @@ export function InquiryForm({ eventType }: InquiryFormProps) {
             Zapytanie ofertowe
           </p>
           <h2 className="mt-3 text-balance text-3xl sm:text-4xl md:text-5xl">
-            Zarezerwuj termin
+            Zapytaj o termin
           </h2>
           <p className="mt-4 text-muted-foreground md:text-lg">
             Odpowiadamy zwykle tego samego dnia. Najpilniej — telefonicznie.
