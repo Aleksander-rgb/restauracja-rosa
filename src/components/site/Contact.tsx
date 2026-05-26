@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { z } from "zod";
-import { Phone, Mail, MapPin, CheckCircle2 } from "lucide-react";
+import { Phone, Mail, MapPin, CheckCircle2, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -115,6 +115,20 @@ export function Contact() {
               <p className="mt-1 font-semibold text-foreground">ul. Modlińska 121</p>
               <p className="text-foreground">03-186 Warszawa, Białołęka</p>
             </div>
+
+            <a
+              href="https://www.google.com/search?sca_esv=7d9c60e3220b4d37&sxsrf=ANbL-n4OyXFgB7qLvmc3xxAqMvOlVkqDzQ:1779801444996&q=Restauracja%20Rosa%20-%20przyj%C4%99cia%2C%20catering%2C%20wesela%2C%20chrzciny%20Opinie&rflfq=1&num=20&stick=H4sIAAAAAAAAAONgkxI2sTA3tTA3MzM1N7G0MLO0MDQ22sDI-IrRISi1uCSxtCgxOStRISi_OFFBV6GgqKoy68jM5MxEHYXkxJLUosy8dB2F8tTi1ByQSEZRVXJmXqWCf0FmXmbqIlaKjQAA9vO0aKAAAAA&rldimm=4875876657498698132&tbm=lcl&hl=pl-PL&sa=X&ved=0CAcQ5foLahcKEwjY2LqHhdeUAxUAAAAAHQAAAAAQBQ#lkt=LocalPoiReviews&arid=Ci9DQUlRQUNvZENodHljRjlvT2pCV2JGaFBRbWMyTTJ0SU1EQlhibVZZU3kweVVXYxAB"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block rounded-2xl border-2 border-primary/20 bg-primary/5 p-6 transition-all hover:border-primary hover:bg-primary/10"
+            >
+              <div className="flex items-center gap-2">
+                <Star className="h-5 w-5 fill-primary text-primary" />
+                <span className="text-sm font-semibold uppercase tracking-wider text-primary">Opinie Google</span>
+              </div>
+              <p className="mt-2 font-semibold text-foreground">Zobacz opinie o Restauracji Rosa</p>
+              <p className="mt-1 text-sm text-muted-foreground">Sprawdź, co piszą nasi Goście</p>
+            </a>
 
             <div className="overflow-hidden rounded-2xl border border-border">
               <iframe
