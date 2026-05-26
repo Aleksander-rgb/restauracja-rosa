@@ -86,7 +86,7 @@ export function Offers() {
                 to={o.to}
                 className="group relative block h-full overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-xl"
               >
-                <div className={`relative overflow-hidden ${o.featured ? "aspect-[16/11]" : "aspect-[4/3]"}`}>
+                <div className={`relative overflow-hidden ${o.featured ? "h-full min-h-[420px]" : "aspect-[4/3]"}`}>
                   <img
                     src={o.img}
                     alt={`${o.title} – Restauracja Rosa`}
