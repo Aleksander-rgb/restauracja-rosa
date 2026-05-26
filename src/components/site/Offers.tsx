@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { Link } from "@tanstack/react-router";
-import wesela from "@/assets/rosa/new-sala-fioletowa.jpg";
+import wesela from "@/assets/rosa/new-stol-roza.jpg";
 import komunia from "@/assets/rosa/Rosa-Nakrycie-Komunia.jpg";
 import chrzciny from "@/assets/rosa/slodki-stol.jpg";
 import jubileusze from "@/assets/rosa/new-urodziny-50.jpg";
