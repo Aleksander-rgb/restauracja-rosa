@@ -11,7 +11,7 @@ export const Route = createFileRoute("/chrzciny")({
       {
         name: "description",
         content:
-          "Kameralne przyjęcie chrzcinowe na Białołęce. Trzy warianty menu od 110 zł/os., dekoracje, kącik dla dzieci. Sprawdź dostępne terminy.",
+          "Kameralne przyjęcie chrzcinowe na Białołęce. 5 wariantów menu od 110 zł/os., dekoracje, kącik dla dzieci. Sprawdź dostępne terminy.",
       },
       { property: "og:title", content: "Chrzciny w Restauracji Rosa" },
       {
@@ -25,12 +25,12 @@ export const Route = createFileRoute("/chrzciny")({
     links: [{ rel: "canonical", href: "/chrzciny" }],
     scripts: [
       faqScript([
-        { question: "Ile kosztują chrzciny w Restauracji Rosa?", answer: "Od 110 zł do 208 zł za osobę w zależności od wybranego pakietu menu." },
-        { question: "Czy można zorganizować chrzciny dla małej grupy?", answer: "Tak, oferujemy kameralne przyjęcia nawet dla kilkunastu osób, jak i większe spotkania do 80 gości." },
+        { question: "Ile kosztują chrzciny w Restauracji Rosa?", answer: "Pakiety od 110 zł do 276 zł za osobę. Cena zależy od wariantu menu i czasu trwania przyjęcia." },
+        { question: "Czy można zorganizować chrzciny dla małej grupy?", answer: "Tak, oferujemy kameralne przyjęcia nawet dla kilkunastu osób, jak i większe spotkania." },
         { question: "Czy jest parking przy Restauracji Rosa na chrzciny?", answer: "Tak, dysponujemy własnym parkingiem i wygodnym dojazdem z Warszawy." },
         { question: "Czy Restauracja Rosa oferuje tort na chrzciny?", answer: "Tak, przygotowujemy tort na zamówienie (120 zł/kg) lub można wnieść własny za dopłatą 60 zł." },
       ]),
-      serviceScript("Chrzciny", "110–208", "/chrzciny"),
+      serviceScript("Chrzciny", "110–276", "/chrzciny"),
     ],
   }),
 });
@@ -46,7 +46,7 @@ function ChrzcinyPage() {
         "— Chrzciny od kilkunastu do 80 osób: pastelowe dekoracje, tort i menu dopasowane do rodziny.",
       ]}
       highlights={[
-        "Trzy warianty menu — od kameralnego po obfite",
+        "Pięć wariantów menu — od kameralnego po obfite",
         "Dekoracja stołu i kwiaty",
         "Tort chrzcinowy na zamówienie",
         "Menu dla dzieci i opcje wege",
@@ -57,20 +57,42 @@ function ChrzcinyPage() {
           name: "Wariant I",
           price: "110 zł",
           duration: "Przyjęcie 3–4 godziny",
-          includes: ["Zupa do wyboru", "II danie do wyboru", "Deser lub ciasto", "Kawa, herbata, woda — bez limitu", "Soki — 0,5 l/os."],
+          includes: ["Zupa do wyboru", "II danie do wyboru", "Deser lub ciasto", "Kawa, herbata, woda bez limitu", "Soki — 0,5 l/os."],
         },
         {
           name: "Wariant II",
-          price: "165 zł",
+          price: "208 zł",
           duration: "Przyjęcie 4–5 godzin",
-          highlight: true,
-          includes: ["Zupa + II danie", "2 przekąski + sałatka", "Pieczywo, marynaty", "Ciasta domowe", "Napoje bez limitu"],
+          includes: ["Zupa + II danie", "3 przekąski do wyboru", "2 sałatki", "Pieczywo, masło, marynaty", "Deser, napoje bez limitu"],
         },
         {
           name: "Wariant III",
-          price: "208 zł",
+          price: "228 zł",
           duration: "Przyjęcie 5–6 godzin",
-          includes: ["Zupa + II danie", "3 przekąski + 2 sałatki", "Deser i owoce filetowane", "Pełen pakiet napojów"],
+          highlight: true,
+          includes: [
+            "Zupa + II danie + dodatkowa zupa",
+            "4 przekąski + 2 sałatki",
+            "Deser i owoce filetowane",
+            "Napoje bez limitu",
+          ],
+        },
+        {
+          name: "Wariant IV",
+          price: "246 zł",
+          duration: "Przyjęcie 5–6 godzin",
+          includes: ["Zupa + 2 dania główne", "5 przekąsek + 2 sałatki", "Deser, owoce, ciasta", "Napoje bez limitu"],
+        },
+        {
+          name: "Wariant V",
+          price: "276 zł",
+          duration: "Przyjęcie 6–7 godzin",
+          includes: [
+            "Zupa + 2 dania główne (dodatkowa zupa)",
+            "6 przekąsek + 3 sałatki",
+            "Deser, owoce, ciasta",
+            "Napoje bez limitu (kawa, soki, woda, napoje)",
+          ],
         },
       ]}
       menu={[
