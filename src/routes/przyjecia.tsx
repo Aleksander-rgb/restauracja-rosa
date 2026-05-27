@@ -49,47 +49,58 @@ function PrzyjeciaPage() {
         "Dwie sale do wyboru — kameralna i większa",
         "Pięć wariantów menu od 110 do 276 zł/os.",
         "Pełna obsługa kelnerska",
-        "Możliwość organizacji eventów firmowych z prezentacjami",
+        "Menu modyfikowane: wege, bezglutenowe, dziecięce",
         "Własny parking, dogodny dojazd z Warszawy",
       ]}
       packages={[
         {
           name: "Wariant I",
           price: "110 zł",
-          duration: "3–4 godziny",
-          includes: ["Zupa", "II danie", "Deser lub ciasto", "Kawa, herbata, woda", "Soki — 0,5 l/os."],
+          duration: "Przyjęcie 3–4 godziny",
+          includes: ["Zupa do wyboru", "II danie do wyboru", "Deser lub ciasto", "Kawa, herbata, woda bez limitu", "Soki — 0,5 l/os."],
         },
         {
           name: "Wariant II",
-          price: "165 zł",
-          duration: "4–5 godzin",
-          includes: ["Zupa + II danie", "2 przekąski + sałatka", "Ciasta domowe", "Napoje bez limitu"],
+          price: "208 zł",
+          duration: "Przyjęcie 4–5 godzin",
+          includes: ["Zupa + II danie", "3 przekąski do wyboru", "2 sałatki", "Pieczywo, masło, marynaty", "Deser, napoje bez limitu"],
         },
         {
           name: "Wariant III",
-          price: "208 zł",
-          duration: "4–5 godzin",
+          price: "228 zł",
+          duration: "Przyjęcie 5–6 godzin",
           highlight: true,
-          includes: ["Zupa + II danie", "3 przekąski + 2 sałatki", "Deser, marynaty, pieczywo", "Napoje bez limitu"],
+          includes: [
+            "Zupa + II danie + dodatkowa zupa",
+            "4 przekąski + 2 sałatki",
+            "Deser i owoce filetowane",
+            "Napoje bez limitu",
+          ],
         },
         {
           name: "Wariant IV",
           price: "246 zł",
-          duration: "5–6 godzin",
+          duration: "Przyjęcie 5–6 godzin",
           includes: ["Zupa + 2 dania główne", "5 przekąsek + 2 sałatki", "Deser, owoce, ciasta", "Napoje bez limitu"],
         },
         {
           name: "Wariant V",
           price: "276 zł",
-          duration: "6–7 godzin",
-          includes: ["Pełne wesele/jubileusz", "6 przekąsek + 3 sałatki", "Desery, owoce, ciasta", "Pełen pakiet napojów"],
+          duration: "Przyjęcie 6–7 godzin",
+          includes: [
+            "Zupa + 2 dania główne (dodatkowa zupa)",
+            "6 przekąsek + 3 sałatki",
+            "Deser, owoce, ciasta",
+            "Napoje bez limitu (kawa, soki, woda, napoje)",
+          ],
         },
       ]}
       notes={[
         "Za dzieci 3–10 lat płatne jest 50%.",
         "Do rachunku doliczany jest serwis 10%.",
-        "Korkowe: 15 zł/os. lub 25 zł/butelkę.",
-        "Białe pokrowce na krzesła: 5 zł/szt.",
+        "Korkowe za własny alkohol: 15 zł/os. lub 25 zł/butelkę.",
+        "Tort: 120 zł/kg; wniesienie własnego — 60 zł.",
+        "Białe pokrowce na krzesła — 5 zł/szt.",
       ]}
       ctaLabel="Zapytaj o termin"
       eventType="Przyjęcie okolicznościowe"
