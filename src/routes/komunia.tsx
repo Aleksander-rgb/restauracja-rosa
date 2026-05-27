@@ -11,7 +11,7 @@ export const Route = createFileRoute("/komunia")({
       {
         name: "description",
         content:
-          "Przyjęcie komunijne na Białołęce: menu 230 zł/os., dekoracje, słodki stół i menu dla dzieci. Sprawdź wolne terminy w maju.",
+          "Przyjęcie komunijne na Białołęce: menu 248 zł/os., dekoracje, słodki stół i menu dla dzieci. Sprawdź wolne terminy w maju.",
       },
       { property: "og:title", content: "Komunia w Restauracji Rosa — Warszawa" },
       {
@@ -26,12 +26,12 @@ export const Route = createFileRoute("/komunia")({
     links: [{ rel: "canonical", href: "/komunia" }],
     scripts: [
       faqScript([
-        { question: "Ile kosztuje przyjęcie komunijne w Restauracji Rosa?", answer: "Kompletne menu komunijne w cenie 230 zł za osobę. W pakiecie zupa, dwa dania główne, przekąski, sałatki, desery i napoje bez limitu." },
+        { question: "Ile kosztuje przyjęcie komunijne w Restauracji Rosa?", answer: "Kompletne menu komunijne w cenie 248 zł za osobę. W pakiecie zupa, dwa dania główne, przekąski, sałatki, desery i napoje bez limitu." },
         { question: "Czy Restauracja Rosa oferuje dekoracje na komunię?", answer: "Tak, dekoracja stołów w stylu komunijnym jest wliczona w cenę pakietu." },
         { question: "Czy jest menu dla dzieci na przyjęciu komunijnym?", answer: "Tak, oferujemy menu dla dzieci oraz opcje wegetariańskie i bezglutenowe." },
         { question: "Gdzie zorganizować komunię na Białołęce?", answer: "Restauracja Rosa przy ul. Modlińskiej 121 — sala bankietowa z wieloletnim doświadczeniem w organizacji komunii." },
       ]),
-      serviceScript("Komunia", "230", "/komunia"),
+      serviceScript("Komunia", "248", "/komunia"),
     ],
   }),
 });
@@ -56,7 +56,7 @@ function KomuniaPage() {
       packages={[
         {
           name: "Menu komunijne",
-          price: "230 zł",
+          price: "248 zł",
           duration: "Pełne przyjęcie ~5 godzin",
           highlight: true,
           includes: [
@@ -116,8 +116,13 @@ function KomuniaPage() {
       notes={[
         "Za dzieci 3–10 lat płatne jest 50%.",
         "Do rachunku doliczany jest serwis 10%.",
-        "Korkowe za własny alkohol: 15 zł/os. lub 25 zł/butelkę.",
-        "Tort: 120 zł/kg; wniesienie własnego — 60 zł.",
+        "Tort – 135,00 zł/kg",
+        "Wniesienie własnego tortu – 60 zł",
+        "Białe pokrowce na krzesła – 5 zł/szt.",
+        "Włoskie wino białe oraz czerwone 0,7 l – 75,00 zł/butelka",
+        "Własny alkohol – opłata korkowa – 15,00 zł/os. lub butelka",
+        "Wino musujące – 40,00 zł/butelka",
+        "Wódka Wyborowa 0,5 l – 75,00 zł/butelka",
       ]}
       ctaLabel="Zapytaj o termin"
       eventType="Komunia"
