@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { OfferPage } from "@/components/site/OfferPage";
 import { faqScript, serviceScript } from "@/lib/schema";
-import hero from "@/assets/rosa/new-urodziny-50.jpg";
+import hero from "@/assets/rosa/new-sala-fioletowa.jpg";
 
 export const Route = createFileRoute("/przyjecia")({
   component: PrzyjeciaPage,
