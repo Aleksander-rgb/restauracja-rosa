@@ -4,7 +4,7 @@ import { Link } from "@tanstack/react-router";
 import wesela from "@/assets/rosa/new-stol-roza.jpg";
 import komunia from "@/assets/rosa/Rosa-Nakrycie-Komunia.jpg";
 import chrzciny from "@/assets/rosa/slodki-stol.jpg";
-import jubileusze from "@/assets/rosa/new-urodziny-50.jpg";
+import jubileusze from "@/assets/rosa/new-sala-fioletowa.jpg";
 import firmowe from "@/assets/rosa/new-stol-fiolet.jpg";
 import catering from "@/assets/rosa/krewetki-czosnek.jpg";
 import stypy from "@/assets/rosa/stypa-konsolacja.jpg";
