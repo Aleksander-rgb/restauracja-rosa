@@ -7,13 +7,13 @@ export const Route = createFileRoute("/przyjecia")({
   component: PrzyjeciaPage,
   head: () => ({
     meta: [
-      { title: "Przyjęcia okolicznościowe Warszawa Białołęka — Restauracja Rosa" },
+      { title: "Eventy firmowe Warszawa Białołęka — Restauracja Rosa" },
       {
         name: "description",
         content:
           "Sala na urodziny, jubileusze, 18-stki, spotkania rodzinne i firmowe. Pięć wariantów menu od 110 zł/os. Sprawdź wolne terminy.",
       },
-      { property: "og:title", content: "Przyjęcia okolicznościowe — Restauracja Rosa" },
+      { property: "og:title", content: "Eventy firmowe — Restauracja Rosa" },
       {
         property: "og:description",
         content: "Urodziny, jubileusze, eventy firmowe — pełna obsługa, dwie sale, własny parking.",
@@ -38,8 +38,8 @@ export const Route = createFileRoute("/przyjecia")({
 function PrzyjeciaPage() {
   return (
     <OfferPage
-      eyebrow="Przyjęcia · Warszawa Białołęka"
-      title="Przyjęcia okolicznościowe"
+      eyebrow="Eventy firmowe · Warszawa Białołęka"
+      title="Eventy firmowe"
       lead="Urodziny, jubileusze, 18-stki, imieniny, spotkania firmowe. Każdą uroczystość organizujemy pod klucz — od dekoracji po wymarzone menu."
       heroImage={hero}
       intro={[
@@ -103,7 +103,7 @@ function PrzyjeciaPage() {
         "Białe pokrowce na krzesła — 5 zł/szt.",
       ]}
       ctaLabel="Zapytaj o termin"
-      eventType="Przyjęcie okolicznościowe"
+      eventType="Event firmowy"
     />
   );
 }
