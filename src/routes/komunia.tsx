@@ -43,6 +43,7 @@ function KomuniaPage() {
       title="Komunia w Restauracji Rosa"
       lead="Uroczyste, ale ciepłe i rodzinne. Zajmiemy się wszystkim — od dekoracji stołu po menu dla najmłodszych — żebyście mogli skupić się na dziecku."
       heroImage={hero}
+      heroFullHeight
       intro={[
         "— Komunia w kameralnej sali: dekoracje, menu dla dzieci, słodki stół i pełna obsługa.",
       ]}
