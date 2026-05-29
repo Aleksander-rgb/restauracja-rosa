@@ -35,12 +35,12 @@ export type OfferPageProps = {
   ctaLabel?: string;
   eventType?: string;
 };
-
 export function OfferPage({
   eyebrow,
   title,
   lead,
   heroImage,
+  heroFullHeight,
   intro,
   highlights,
   packages,
@@ -55,6 +55,11 @@ export function OfferPage({
       <Navbar />
 
       {/* Hero */}
+      <section
+        className={`relative isolate overflow-hidden pt-28 pb-16 md:pt-36 md:pb-24 ${
+          heroFullHeight ? "min-h-screen flex items-center" : ""
+        }`}
+      >
       <section className="relative isolate overflow-hidden pt-28 pb-16 md:pt-36 md:pb-24">
         <img
           src={heroImage}
