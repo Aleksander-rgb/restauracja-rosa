@@ -60,7 +60,6 @@ export function OfferPage({
           heroFullHeight ? "min-h-screen flex items-center" : ""
         }`}
       >
-      <section className="relative isolate overflow-hidden pt-28 pb-16 md:pt-36 md:pb-24">
         <img
           src={heroImage}
           alt={title}
