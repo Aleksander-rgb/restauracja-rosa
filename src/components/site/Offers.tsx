@@ -39,7 +39,7 @@ const offers = [
     title: "Eventy firmowe",
     desc: "Spotkania integracyjne, konferencje, kolacje świąteczne i spotkania biznesowe.",
     img: firmowe,
-    to: "/przyjecia" as const,
+    to: "/eventy-firmowe" as const,
   },
   {
     title: "Catering",
