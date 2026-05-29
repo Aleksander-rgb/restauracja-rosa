@@ -13,6 +13,7 @@ import { Route as WeseleRouteImport } from './routes/wesele'
 import { Route as StypaRouteImport } from './routes/stypa'
 import { Route as PrzyjeciaRouteImport } from './routes/przyjecia'
 import { Route as KomuniaRouteImport } from './routes/komunia'
+import { Route as EventyFirmoweRouteImport } from './routes/eventy-firmowe'
 import { Route as ChrzcinyRouteImport } from './routes/chrzciny'
 import { Route as CateringRouteImport } from './routes/catering'
 import { Route as IndexRouteImport } from './routes/index'
@@ -37,6 +38,11 @@ const KomuniaRoute = KomuniaRouteImport.update({
   path: '/komunia',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EventyFirmoweRoute = EventyFirmoweRouteImport.update({
+  id: '/eventy-firmowe',
+  path: '/eventy-firmowe',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ChrzcinyRoute = ChrzcinyRouteImport.update({
   id: '/chrzciny',
   path: '/chrzciny',
@@ -57,6 +63,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/catering': typeof CateringRoute
   '/chrzciny': typeof ChrzcinyRoute
+  '/eventy-firmowe': typeof EventyFirmoweRoute
   '/komunia': typeof KomuniaRoute
   '/przyjecia': typeof PrzyjeciaRoute
   '/stypa': typeof StypaRoute
@@ -66,6 +73,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/catering': typeof CateringRoute
   '/chrzciny': typeof ChrzcinyRoute
+  '/eventy-firmowe': typeof EventyFirmoweRoute
   '/komunia': typeof KomuniaRoute
   '/przyjecia': typeof PrzyjeciaRoute
   '/stypa': typeof StypaRoute
@@ -76,6 +84,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/catering': typeof CateringRoute
   '/chrzciny': typeof ChrzcinyRoute
+  '/eventy-firmowe': typeof EventyFirmoweRoute
   '/komunia': typeof KomuniaRoute
   '/przyjecia': typeof PrzyjeciaRoute
   '/stypa': typeof StypaRoute
@@ -87,6 +96,7 @@ export interface FileRouteTypes {
     | '/'
     | '/catering'
     | '/chrzciny'
+    | '/eventy-firmowe'
     | '/komunia'
     | '/przyjecia'
     | '/stypa'
@@ -96,6 +106,7 @@ export interface FileRouteTypes {
     | '/'
     | '/catering'
     | '/chrzciny'
+    | '/eventy-firmowe'
     | '/komunia'
     | '/przyjecia'
     | '/stypa'
@@ -105,6 +116,7 @@ export interface FileRouteTypes {
     | '/'
     | '/catering'
     | '/chrzciny'
+    | '/eventy-firmowe'
     | '/komunia'
     | '/przyjecia'
     | '/stypa'
@@ -115,6 +127,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CateringRoute: typeof CateringRoute
   ChrzcinyRoute: typeof ChrzcinyRoute
+  EventyFirmoweRoute: typeof EventyFirmoweRoute
   KomuniaRoute: typeof KomuniaRoute
   PrzyjeciaRoute: typeof PrzyjeciaRoute
   StypaRoute: typeof StypaRoute
@@ -151,6 +164,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof KomuniaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/eventy-firmowe': {
+      id: '/eventy-firmowe'
+      path: '/eventy-firmowe'
+      fullPath: '/eventy-firmowe'
+      preLoaderRoute: typeof EventyFirmoweRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/chrzciny': {
       id: '/chrzciny'
       path: '/chrzciny'
@@ -179,6 +199,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CateringRoute: CateringRoute,
   ChrzcinyRoute: ChrzcinyRoute,
+  EventyFirmoweRoute: EventyFirmoweRoute,
   KomuniaRoute: KomuniaRoute,
   PrzyjeciaRoute: PrzyjeciaRoute,
   StypaRoute: StypaRoute,

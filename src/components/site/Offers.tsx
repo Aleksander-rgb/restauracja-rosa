@@ -34,12 +34,12 @@ const offers = [
     desc: "Okrągłe rocznice, urodziny i jubileusze — celebrujemy razem z Państwem.",
     img: jubileusze,
     to: "/przyjecia" as const,
-  },
   {
     title: "Eventy firmowe",
     desc: "Spotkania integracyjne, konferencje, kolacje świąteczne i spotkania biznesowe.",
     img: firmowe,
-    to: "/przyjecia" as const,
+    to: "/eventy-firmowe" as const,
+  },
   },
   {
     title: "Catering",
