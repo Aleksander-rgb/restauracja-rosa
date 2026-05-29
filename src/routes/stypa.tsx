@@ -26,7 +26,7 @@ export const Route = createFileRoute("/stypa")({
     scripts: [
       faqScript([
         { question: "Czy można zorganizować stypę w krótkim czasie?", answer: "Tak, jesteśmy w stanie przygotować konsolację zwykle w ciągu 1–2 dni od kontaktu." },
-        { question: "Ile kosztuje konsolacja w Restauracji Rosa?", answer: "Pakiet konsolacyjny w cenie 85 zł za osobę. Zupa, danie główne, przekąski, ciasto i napoje wliczone." },
+        { question: "Ile kosztuje konsolacja w Restauracji Rosa?", answer: "Pakiet konsolacyjny w cenie 85 zł za osobę. Zupa, danie główne, ciasto i napoje wliczone." },
         { question: "Czy jest osobna sala na stypę?", answer: "Tak, dysponujemy oddzielną, spokojną salą z dyskretną obsługą kelnerską." },
         { question: "Czy Restauracja Rosa pomaga w organizacji stypy?", answer: "Tak, pomagamy z liczbą gości, układem stołu, menu oraz w razie potrzeby z transportem gości." },
       ]),
@@ -61,8 +61,6 @@ function StypaPage() {
           includes: [
             "Zupa (dwie do wyboru — pół na pół)",
             "Danie główne z dodatkami",
-            "Półmiski wędlin i sery",
-            "Sałatka, pieczywo, marynaty",
             "Ciasto domowe",
             "Kawa, herbata, woda, soki",
           ],
@@ -86,10 +84,6 @@ function StypaPage() {
             "Pierś z kurczaka w sosie grzybowym",
             "Ziemniaki, kasza, surówki",
           ],
-        },
-        {
-          title: "Przekąski i ciasta",
-          items: ["Półmiski wędlin", "Sery z dodatkami", "Sałatka jarzynowa", "Sernik, szarlotka, makowiec"],
         },
       ]}
       notes={[
