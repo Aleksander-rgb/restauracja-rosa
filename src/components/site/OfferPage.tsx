@@ -26,6 +26,7 @@ export type OfferPageProps = {
   title: string;
   lead: string;
   heroImage: string;
+  heroFullHeight?: boolean;
   intro: string[];
   highlights?: string[];
   packages?: OfferPackage[];
