@@ -9,43 +9,18 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as WeseleRouteImport } from './routes/wesele'
-import { Route as StypaRouteImport } from './routes/stypa'
-import { Route as PrzyjeciaRouteImport } from './routes/przyjecia'
-import { Route as KomuniaRouteImport } from './routes/komunia'
-import { Route as EventyFirmoweRouteImport } from './routes/eventy-firmowe'
-import { Route as ChrzcinyRouteImport } from './routes/chrzciny'
-import { Route as CateringRouteImport } from './routes/catering'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as CateringRouteImport } from './routes/catering'
+import { Route as ChrzcinyRouteImport } from './routes/chrzciny'
+import { Route as EventyFirmoweRouteImport } from './routes/eventy-firmowe'
+import { Route as KomuniaRouteImport } from './routes/komunia'
+import { Route as PrzyjeciaRouteImport } from './routes/przyjecia'
+import { Route as StypaRouteImport } from './routes/stypa'
+import { Route as WeseleRouteImport } from './routes/wesele'
 
-const WeseleRoute = WeseleRouteImport.update({
-  id: '/wesele',
-  path: '/wesele',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const StypaRoute = StypaRouteImport.update({
-  id: '/stypa',
-  path: '/stypa',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PrzyjeciaRoute = PrzyjeciaRouteImport.update({
-  id: '/przyjecia',
-  path: '/przyjecia',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const KomuniaRoute = KomuniaRouteImport.update({
-  id: '/komunia',
-  path: '/komunia',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const EventyFirmoweRoute = EventyFirmoweRouteImport.update({
-  id: '/eventy-firmowe',
-  path: '/eventy-firmowe',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ChrzcinyRoute = ChrzcinyRouteImport.update({
-  id: '/chrzciny',
-  path: '/chrzciny',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CateringRoute = CateringRouteImport.update({
@@ -53,9 +28,34 @@ const CateringRoute = CateringRouteImport.update({
   path: '/catering',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const ChrzcinyRoute = ChrzcinyRouteImport.update({
+  id: '/chrzciny',
+  path: '/chrzciny',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EventyFirmoweRoute = EventyFirmoweRouteImport.update({
+  id: '/eventy-firmowe',
+  path: '/eventy-firmowe',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KomuniaRoute = KomuniaRouteImport.update({
+  id: '/komunia',
+  path: '/komunia',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrzyjeciaRoute = PrzyjeciaRouteImport.update({
+  id: '/przyjecia',
+  path: '/przyjecia',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StypaRoute = StypaRouteImport.update({
+  id: '/stypa',
+  path: '/stypa',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WeseleRoute = WeseleRouteImport.update({
+  id: '/wesele',
+  path: '/wesele',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -136,46 +136,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/wesele': {
-      id: '/wesele'
-      path: '/wesele'
-      fullPath: '/wesele'
-      preLoaderRoute: typeof WeseleRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/stypa': {
-      id: '/stypa'
-      path: '/stypa'
-      fullPath: '/stypa'
-      preLoaderRoute: typeof StypaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/przyjecia': {
-      id: '/przyjecia'
-      path: '/przyjecia'
-      fullPath: '/przyjecia'
-      preLoaderRoute: typeof PrzyjeciaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/komunia': {
-      id: '/komunia'
-      path: '/komunia'
-      fullPath: '/komunia'
-      preLoaderRoute: typeof KomuniaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/eventy-firmowe': {
-      id: '/eventy-firmowe'
-      path: '/eventy-firmowe'
-      fullPath: '/eventy-firmowe'
-      preLoaderRoute: typeof EventyFirmoweRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/chrzciny': {
-      id: '/chrzciny'
-      path: '/chrzciny'
-      fullPath: '/chrzciny'
-      preLoaderRoute: typeof ChrzcinyRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/catering': {
@@ -185,11 +150,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CateringRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/chrzciny': {
+      id: '/chrzciny'
+      path: '/chrzciny'
+      fullPath: '/chrzciny'
+      preLoaderRoute: typeof ChrzcinyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/eventy-firmowe': {
+      id: '/eventy-firmowe'
+      path: '/eventy-firmowe'
+      fullPath: '/eventy-firmowe'
+      preLoaderRoute: typeof EventyFirmoweRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/komunia': {
+      id: '/komunia'
+      path: '/komunia'
+      fullPath: '/komunia'
+      preLoaderRoute: typeof KomuniaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/przyjecia': {
+      id: '/przyjecia'
+      path: '/przyjecia'
+      fullPath: '/przyjecia'
+      preLoaderRoute: typeof PrzyjeciaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/stypa': {
+      id: '/stypa'
+      path: '/stypa'
+      fullPath: '/stypa'
+      preLoaderRoute: typeof StypaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/wesele': {
+      id: '/wesele'
+      path: '/wesele'
+      fullPath: '/wesele'
+      preLoaderRoute: typeof WeseleRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
