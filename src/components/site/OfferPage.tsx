@@ -254,7 +254,7 @@ export function OfferPage({
                   </a>
                 </Button>
                 <Button asChild variant="outline">
-                  <a href="mailto:kontakt@restauracjarosa.waw.pl">
+                  <a href="mailto:biuro@restauracjarosa.pl">
                     <Mail className="mr-2 h-4 w-4" /> Napisz
                   </a>
                 </Button>

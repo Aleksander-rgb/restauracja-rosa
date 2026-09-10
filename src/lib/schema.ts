@@ -9,7 +9,7 @@ export function localBusinessScript() {
       name: "Restauracja Rosa",
       image: "/og.jpg",
       telephone: "+48 501 384 504",
-      email: "kontakt@restauracjarosa.waw.pl",
+      email: "biuro@restauracjarosa.pl",
       url: "/",
       address: {
         "@type": "PostalAddress",

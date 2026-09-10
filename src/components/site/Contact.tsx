@@ -99,13 +99,13 @@ export function Contact() {
             </a>
 
             <a
-              href="mailto:kontakt@restauracjarosa.waw.pl"
+              href="mailto:biuro@restauracjarosa.pl"
               className="block rounded-2xl border border-border bg-card p-6 transition-all hover:border-primary hover:shadow-md"
             >
               <Mail className="h-6 w-6 text-primary" />
               <p className="mt-3 text-sm text-muted-foreground">Napisz e-mail</p>
               <p className="mt-1 font-semibold text-foreground break-all">
-                kontakt@restauracjarosa.waw.pl
+                biuro@restauracjarosa.pl
               </p>
             </a>
 
